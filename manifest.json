@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Word Remover",
+  "version": "1.0.0",
+  "description": "Delete user-defined words from every webpage in real-time.",
+  "options_page": "options.html",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Word Remover"
+  }
+}
+

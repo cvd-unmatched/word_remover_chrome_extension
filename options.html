@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Word Remover - Options</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif; margin: 16px; }
+    h1 { font-size: 20px; margin: 0 0 12px; }
+    .row { display: flex; gap: 8px; margin-bottom: 12px; }
+    input[type="text"] { flex: 1; padding: 8px; font-size: 14px; }
+    button { padding: 8px 12px; font-size: 14px; cursor: pointer; }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li { display: flex; align-items: center; justify-content: space-between; padding: 8px; border: 1px solid #ddd; border-radius: 6px; margin-bottom: 8px; }
+    .tag { font-weight: 600; }
+    .muted { color: #666; font-size: 12px; margin-top: 8px; }
+  </style>
+  <script defer src="options.js"></script>
+  <link rel="icon" href="icons/icon32.png">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;">
+  </head>
+<body>
+  <h1>Word Remover</h1>
+  <div class="row">
+    <input id="wordInput" type="text" placeholder="Add a word to remove (case-insensitive)" />
+    <button id="addBtn">Add</button>
+  </div>
+  <ul id="wordList"></ul>
+  <div class="muted">Words are matched as whole words and removed from page text, excluding inputs and editable fields.</div>
+</body>
+</html>
+
+
